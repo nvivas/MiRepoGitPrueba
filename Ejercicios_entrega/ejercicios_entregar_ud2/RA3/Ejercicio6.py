@@ -54,7 +54,3 @@ while cont < 4:
     else:
         print("¡¡¡¡¡¡  FELICIDADES  !!!!!")
         print("\n")    
- 
-
-    
-
