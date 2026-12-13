@@ -34,7 +34,7 @@ inventario: list = [producto1, producto2, producto3]
 print("La lista completa es: ", inventario)
 
 # 4. Mostrar únicamente el nombre del segundo producto de la lista.
-print("\nEl nombre del segundo inventario es: ", inventario[1])
+print("\nEl nombre del segundo inventario es: ", inventario[1]['nombre'])
 
 # 5. Modificar la cantidad de monitores disponibles, estableciendo su valor en 4.
 inventario[2]["cantidad"] = 4

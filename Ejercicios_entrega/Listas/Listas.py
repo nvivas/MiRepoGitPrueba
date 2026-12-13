@@ -17,5 +17,4 @@ lista.remove(7)
 # 5. Mostrar por pantalla la lista resultante y el número total de elementos que contiene.
 print("La lista resultante es:", lista)
 print("Número de elementos:", len(lista))
-print()
 
